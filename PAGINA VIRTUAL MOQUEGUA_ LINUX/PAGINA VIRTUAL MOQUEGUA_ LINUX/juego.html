@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Game | Juego de la Serpiente</title>
+
+    <link rel="stylesheet" href="style7.css">
+    <script src="juegoscript.js" defer></script>
+</head>
+
+<body>
+    <header> 
+            <img src="IMAGENES_LUG/LOGO_MOQUEGUA_TURISTICA.png" alt="LOGO MOQUEGUA TURÍSTICA">
+            <h1>MOQUEGUA TURÍSTICA</h1>
+                <nav>
+                <a href="index.html"> INICIO </a>
+                <a href="lugares.html"> LUGARES TURÍSTICOS </a>
+                <a href="gastronomia.html"> GASTRONOMÍA </a>
+                <a href="bebidas.html"> BEBIDAS </a>
+                <a href="galeria.html"> GALERÍA </a>
+                <a href="juego.html"> JUEGO </a>
+                <a href="contacto.html"> CONTACTO </a>
+                </nav>
+        </header>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <div class="logo">🐍</div>
+            <h1>Snake Game</h1>
+            <p>¡Come, crece y consigue la máxima puntuación!</p>
+        </header>
+
+        <section class="panel-puntuacion">
+            <div class="marcador">
+                <span class="etiqueta">PUNTUACIÓN</span>
+                <span id="puntuacion">0</span>
+            </div>
+
+            <div class="marcador">
+                <span class="etiqueta">RÉCORD</span>
+                <span id="record">0</span>
+            </div>
+        </section>
+
+        <section class="zona-juego">
+
+            <div class="barra-juego">
+                <span class="estado">
+                    <span id="indicador" class="punto"></span>
+                    <span id="estado">Listo para jugar</span>
+                </span>
+
+                <span class="nivel">
+                    NIVEL <span id="nivel">1</span>
+                </span>
+            </div>
+
+            <div class="tablero-contenedor">
+
+                <canvas
+                    id="tablero"
+                    width="400"
+                    height="400"
+                    aria-label="Tablero del juego de la serpiente">
+                </canvas>
+
+                <div id="pantalla-inicial" class="superposicion">
+                    <div class="icono-grande">🐍</div>
+                    <h2>¿Listo para jugar?</h2>
+                    <p>Come las manzanas y evita chocar.</p>
+                    <button id="btn-iniciar" class="boton principal">
+                        ▶ Iniciar juego
+                    </button>
+                </div>
+
+                <div id="pantalla-final" class="superposicion oculta">
+                    <div class="icono-grande">💥</div>
+                    <h2>¡Fin del juego!</h2>
+                    <p>Tu puntuación fue:</p>
+                    <div id="resultado-final">0</div>
+                    <button id="btn-reintentar" class="boton principal">
+                        🔄 Jugar de nuevo
+                    </button>
+                </div>
+
+                <div id="pantalla-pausa" class="superposicion oculta">
+                    <div class="icono-grande">⏸️</div>
+                    <h2>Juego en pausa</h2>
+                    <p>Descansa un momento.</p>
+                    <button id="btn-continuar" class="boton principal">
+                        ▶ Continuar
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="controles">
+                <button id="btn-pausa" class="boton secundario" disabled>
+                    ⏸ Pausar
+                </button>
+
+                <button id="btn-reiniciar" class="boton secundario">
+                    🔄 Reiniciar
+                </button>
+            </div>
+
+        </section>
+
+        <section class="instrucciones">
+            <h3>🎮 ¿Cómo jugar?</h3>
+
+            <div class="instruccion">
+                <span class="tecla">↑ ↓ ← →</span>
+                <span>Mueve la serpiente con las flechas.</span>
+            </div>
+
+            <div class="instruccion">
+                <span class="tecla">W A S D</span>
+                <span>También puedes utilizar estas teclas.</span>
+            </div>
+
+            <div class="instruccion">
+                <span class="tecla">ESPACIO</span>
+                <span>Pausa o continúa la partida.</span>
+            </div>
+
+            <p class="consejo">
+                💡 Cada manzana vale 10 puntos. ¡Intenta superar tu récord!
+            </p>
+        </section>
+
+        <footer>
+            <p>Snake Game · Desarrollado con HTML, CSS y JavaScript</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

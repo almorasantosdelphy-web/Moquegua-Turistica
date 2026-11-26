@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f1f9f1;
+    color: #000000;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: #17531b;
+    padding: 15px 5%;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* ===== LOGO ===== */
+header img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* ===== TÍTULO PRINCIPAL ===== */
+h1 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN ===== */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+    margin-left: auto;
+}
+
+/* ===== ENLACES DEL MENÚ ===== */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+/* ===== EFECTO AL PASAR EL CURSOR ===== */
+nav a:hover {
+    color: #FFD700;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* ===== TÍTULOS SECUNDARIOS ===== */
+h2 {
+    color: #1B5E20;
+    font-size: 30px;
+}
+
+/* ===== PÁRRAFOS ===== */
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ===== IMÁGENES DEL CONTENIDO ===== */
+main img {
+    width: 750px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    text-align: center;
+    background-color: #17531b;
+    color: white;
+    padding: 18px;
+}
